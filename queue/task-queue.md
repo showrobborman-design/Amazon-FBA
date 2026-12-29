@@ -3,7 +3,7 @@
 Status: `pending` = করা যাবে, `done` = শেষ, `blocked-needs-sourav` = সৌরভের সিদ্ধান্ত/টাকা/account লাগবে।
 নিয়ম: প্রতিদিনের run সবার উপরের pending task-টা নেবে।
 
-- [ ] pending | Product Research | Cat niche-এ ২০টা product idea shortlist (free source), প্রতিটার পাশে কেন ভালো/খারাপ এক লাইন → research/product-ideas.md
+- [x] done (2026-12-29) | Product Research | Cat niche-এ ২০টা product idea shortlist → research/product-ideas.md
 - [ ] pending | Product Research | Shortlist থেকে top ৫টার scorecard (demand/competition/ওজন-ভাঙা ঝুঁকি/margin ধারণা, sourceসহ) → research/product-scorecard.md update
 - [ ] pending | Seller Account | Bangladesh থেকে seller account checklist (Individual plan, কাগজপত্র, payout route যাচাইয়ের প্রশ্ন) → team/02-seller-account.md update
 - [ ] pending | Brand | Cat niche brand name-এর ১০টা idea + কোনটা কেন ভালো (trademark ঝুঁকি নোটসহ) → team/04-brand.md update
