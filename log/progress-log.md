@@ -9,6 +9,12 @@ Format (প্রতিটা run-এ উপরে নতুন entry):
 - সৌরভের কাছে লাগবে: <কিছু থাকলে, না থাকলে "কিছু না">
 ```
 
+## 2026-12-29 রাত (Asia/Dhaka)
+- Task: Queue-র সব pending একসাথে (সৌরভ বলল এখনই শুরু, কাল নয়)
+- হলো: Top ৫ scorecard (research/product-scorecard.md, litter mat এগিয়ে, অনুমান চিহ্নিত); seller checklist (team/02, Individual $0.99/sale, payout যাচাই বাকি); ১০টা brand name (team/04, PawNest/SB Paw এগিয়ে, trademark যাচাই বাকি); খরচের খসড়া (team/07, সব অনুমান); queue-তে ৪টা done, নতুন ২টা pending (listing খসড়া, ছবির plan)
+- পরের ধাপ: Listing খসড়া
+- সৌরভের কাছে লাগবে: seller account খোলা (নিজে submit), sample-এর টাকা/অনুমতি — দুটোই blocked
+
 ## 2026-12-29 সন্ধ্যা — sbporosh.shop চালু (Asia/Dhaka)
 - Task: Brand website চালু (সৌরভের সিদ্ধান্ত)
 - হলো: backup-এর nginx conf + SSL cert (মেয়াদ 2027-03-27) দিয়ে sbporosh.shop/www আবার চালু; গেম সাইট ফেরত আনা হয়নি (সৌরভ গেম সাইট চায়নি) — homepage এখন cat/pet brand page (website/index.html), robots/sitemapসহ; cert auto-renewal config ফেরত; বাইরে থেকে যাচাই: sbporosh/www 200, aponzon/toolorabox/mikonewk 200 (অক্ষত)
