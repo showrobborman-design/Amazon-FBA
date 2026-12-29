@@ -17,3 +17,8 @@ Website: sbporosh.shop (⚠️ বর্তমানে server থেকে স�
 - কোনো টাকা খরচ নয় অনুমতি ছাড়া; কোনো account creation তার password দিয়ে নয় — সে নিজে submit করবে
 - অন্য repo থেকে code copy নয়, শুধু idea
 - প্রতিটা ধাপ plan/step-by-step.md অনুযায়ী, প্রমাণসহ report
+
+## Self-running (স্বয়ংক্রিয়)
+- নিয়ম: AGENTS.md | Daily cron: automation/daily-cron.md (cron id `amazon-fba-daily`, প্রতিদিন ~সকাল ১০টা BD)
+- Task queue: queue/task-queue.md | Progress log: log/progress-log.md
+- সৌরভের command ছাড়াই প্রতিদিন একটা করে task এগোবে; টাকা/account/সিদ্ধান্ত লাগলে থামবে ও জানাবে।
