@@ -2,7 +2,7 @@
 
 মালিক: সৌরভ (Showrob Chandro Bormon) | শুরু: 2026-12-29 | বাজেট: ০ টাকা (zero-budget phase)
 Niche: বিড়াল / পোষা প্রাণী — পোশাক, খাবার, খেলনা, grooming, litter, bed, carrier, সব pet supplies
-Website: sbporosh.shop (⚠️ বর্তমানে server থেকে সরানো/redirect অবস্থায় — আবার চালু করতে হবে)
+Website: sbporosh.shop (✅ 2026-12-29 সন্ধ্যায় brand website হিসেবে চালু, HTTP 200 যাচাই করা; source: website/)
 
 ## টিম (agents/roles)
 1. Product Research — team/01-product-research.md

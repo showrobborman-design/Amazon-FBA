@@ -10,4 +10,4 @@ Status: `pending` = করা যাবে, `done` = শেষ, `blocked-needs-s
 - [ ] pending | Finance | Zero-budget থেকে launch পর্যন্ত খরচের হিসাবের খসড়া (sample/shipping/FBA fee ধারণা, অনুমান চিহ্নিত) → team/07-finance.md update
 - [ ] blocked-needs-sourav | Seller Account | Amazon seller account খোলা — সৌরভ নিজে login/submit করবে
 - [ ] blocked-needs-sourav | Sourcing | Sample order — টাকা লাগবে, সৌরভের অনুমতি ছাড়া নয়
-- [ ] blocked-needs-sourav | Brand Website | sbporosh.shop আবার চালু করা কিনা — সৌরভের সিদ্ধান্ত
+- [x] done (2026-12-29) | Brand Website | sbporosh.shop সৌরভের সিদ্ধান্তে আবার চালু — cat/pet brand homepage, HTTP 200

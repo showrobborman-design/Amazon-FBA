@@ -9,6 +9,12 @@ Format (প্রতিটা run-এ উপরে নতুন entry):
 - সৌরভের কাছে লাগবে: <কিছু থাকলে, না থাকলে "কিছু না">
 ```
 
+## 2026-12-29 সন্ধ্যা — sbporosh.shop চালু (Asia/Dhaka)
+- Task: Brand website চালু (সৌরভের সিদ্ধান্ত)
+- হলো: backup-এর nginx conf + SSL cert (মেয়াদ 2027-03-27) দিয়ে sbporosh.shop/www আবার চালু; গেম সাইট ফেরত আনা হয়নি (সৌরভ গেম সাইট চায়নি) — homepage এখন cat/pet brand page (website/index.html), robots/sitemapসহ; cert auto-renewal config ফেরত; বাইরে থেকে যাচাই: sbporosh/www 200, aponzon/toolorabox/mikonewk 200 (অক্ষত)
+- পরের ধাপ: Top ৫টার scorecard
+- সৌরভের কাছে লাগবে: কিছু না
+
 ## 2026-12-29 সন্ধ্যা (Asia/Dhaka)
 - Task: Cat niche-এ ২০টা product idea shortlist (queue-র প্রথম pending)
 - হলো: research/product-ideas.md তৈরি — ২০টা idea, প্রতিটার ভালো/খারাপ এক লাইন, free source (Accio, PetsLady) উল্লেখসহ; খাবার/litter বড় category হলেও শুরুতে বাদ রাখার কারণ লেখা; queue-তে task done mark
