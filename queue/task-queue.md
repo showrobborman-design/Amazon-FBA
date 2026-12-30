@@ -11,5 +11,6 @@ Status: `pending` = করা যাবে, `done` = শেষ, `blocked-needs-s
 - [ ] blocked-needs-sourav | Seller Account | Amazon seller account খোলা — সৌরভ নিজে login/submit করবে
 - [ ] blocked-needs-sourav | Sourcing | Sample order — টাকা লাগবে, সৌরভের অনুমতি ছাড়া নয়
 - [x] done (2026-12-29) | Brand Website | sbporosh.shop সৌরভের সিদ্ধান্তে আবার চালু — cat/pet brand homepage, HTTP 200
-- [ ] pending | Listing | Top product (litter mat ধারণা) listing খসড়া: title/bullet/description → team/05-listing.md update
+- [x] done (2026-12-30) | Listing | Top product (litter mat ধারণা) listing খসড়া: title/bullet/description → team/05-listing.md update
 - [ ] pending | Images | Product ছবির plan (কী কী ছবি লাগবে, AI ছবির সীমা) → team/06-images.md update
+- [ ] pending | Sourcing | Litter mat supplier খোঁজার checklist (MOQ/material/size/ওজন প্রশ্নের তালিকা, যোগাযোগ নয়) → team/03-sourcing.md update

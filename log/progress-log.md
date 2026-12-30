@@ -9,6 +9,12 @@ Format (প্রতিটা run-এ উপরে নতুন entry):
 - সৌরভের কাছে লাগবে: <কিছু থাকলে, না থাকলে "কিছু না">
 ```
 
+## 2026-12-30 (Asia/Dhaka)
+- Task: Listing খসড়া — top product litter mat (queue-র প্রথম pending)
+- হলো: team/05-listing.md-তে পূর্ণ খসড়া — 2টা title বিকল্প (PawNest/SB Paw, 75 character নিয়মের ভেতরে), Item Highlights, 5টা bullet (প্রতিটা 255 character-এর নিচে), description, backend search terms (131 byte); নিয়মের source দেওয়া, কোনো শতাংশ/guarantee/BPA-free দাবি নয়; size/material/রঙ sample যাচাই ছাড়া বসানো হয়নি, publish-আগের checklist যোগ করা; queue-তে listing done, নতুন pending: sourcing checklist
+- পরের ধাপ: Images — product ছবির plan
+- সৌরভের কাছে লাগবে: এখন নতুন কিছু না; আগের blocked দুটোই আছে — seller account খোলা (নিজে submit), sample-এর টাকা/অনুমতি
+
 ## 2026-12-29 রাত (Asia/Dhaka)
 - Task: Queue-র সব pending একসাথে (সৌরভ বলল এখনই শুরু, কাল নয়)
 - হলো: Top ৫ scorecard (research/product-scorecard.md, litter mat এগিয়ে, অনুমান চিহ্নিত); seller checklist (team/02, Individual $0.99/sale, payout যাচাই বাকি); ১০টা brand name (team/04, PawNest/SB Paw এগিয়ে, trademark যাচাই বাকি); খরচের খসড়া (team/07, সব অনুমান); queue-তে ৪টা done, নতুন ২টা pending (listing খসড়া, ছবির plan)
@@ -32,3 +38,5 @@ Format (প্রতিটা run-এ উপরে নতুন entry):
 - হলো: AGENTS.md (autonomous rules), automation/daily-cron.md, queue/task-queue.md, log/progress-log.md তৈরি; daily cron `amazon-fba-daily` তৈরি, কিন্তু budget ভরা থাকায় চালু বাকি (automation/daily-cron.md দেখো)
 - পরের ধাপ: Cat niche ২০টা product idea shortlist
 - সৌরভের কাছে লাগবে: এখন কিছু না (seller account/sample-এর সময় লাগবে)
+
+- 2026-12-29 19:31 BD: sbporosh.shop premium cat theme redesign live (hero + 6 categories with real photos, coming soon, no fake prices) — verified 200.
