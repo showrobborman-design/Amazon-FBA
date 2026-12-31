@@ -9,6 +9,12 @@ Format (প্রতিটা run-এ উপরে নতুন entry):
 - সৌরভের কাছে লাগবে: <কিছু থাকলে, না থাকলে "কিছু না">
 ```
 
+## 2026-12-31 (Asia/Dhaka)
+- Task: Images — product ছবির plan (queue-র প্রথম pending)
+- হলো: team/06-images.md-তে পূর্ণ plan — Amazon নিয়ম sourceসহ (main image pure white RGB 255,255,255, 85% frame, 1,000px+ zoom; target 2,000×2,000 JPEG), litter mat-এর ৭টা slot (main/infographic/lifestyle/size/detail/পরিষ্কার 3 ধাপ/what's in box) + video ধারণা, infographic লেখার খসড়া (শতাংশ দাবি ছাড়া), AI সীমা (AI product main image নয়, AI মানুষ থাকলে contains-synthetic-performer tag — আমাদের plan-এ মানুষ নেই), sample এলে ফোনে zero-budget shooting plan ও checklist; queue-তে images done, নতুন pending: brand trademark search checklist
+- পরের ধাপ: Sourcing — litter mat supplier খোঁজার checklist
+- সৌরভের কাছে লাগবে: এখন নতুন কিছু না; আগের blocked দুটোই আছে — seller account খোলা (নিজে submit), sample-এর টাকা/অনুমতি
+
 ## 2026-12-30 (Asia/Dhaka)
 - Task: Listing খসড়া — top product litter mat (queue-র প্রথম pending)
 - হলো: team/05-listing.md-তে পূর্ণ খসড়া — 2টা title বিকল্প (PawNest/SB Paw, 75 character নিয়মের ভেতরে), Item Highlights, 5টা bullet (প্রতিটা 255 character-এর নিচে), description, backend search terms (131 byte); নিয়মের source দেওয়া, কোনো শতাংশ/guarantee/BPA-free দাবি নয়; size/material/রঙ sample যাচাই ছাড়া বসানো হয়নি, publish-আগের checklist যোগ করা; queue-তে listing done, নতুন pending: sourcing checklist
