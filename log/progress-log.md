@@ -9,6 +9,12 @@ Format (প্রতিটা run-এ উপরে নতুন entry):
 - সৌরভের কাছে লাগবে: <কিছু থাকলে, না থাকলে "কিছু না">
 ```
 
+## 2027-01-01 (Asia/Dhaka)
+- Task: Sourcing — litter mat supplier খোঁজার checklist (queue-র প্রথম pending)
+- হলো: team/03-sourcing.md-তে পূর্ণ checklist — যোগাযোগের আগের spec sheet (EVA/honeycomb/waterproof, প্রচলিত মাপ উদাহরণসহ source), supplier filter (Verified badge মানেই মানের গ্যারান্টি নয়, Trade Assurance, factory বনাম trading), সবার জন্য একই RFQ প্রশ্ন (MOQ, 100/300/500 ধাপে দাম, sample খরচ/দিন, lead time, unit ওজন/carton, certificate, payment terms), FBA poly bag নিয়ম (1.5 mil, 5 inch মুখে suffocation warning, barcode scan — sourceসহ), sample যাচাই, red flag, খালি তুলনার টেবিল, আর না-পাঠানো যোগাযোগের খসড়া বার্তা; কোনো supplier-কে যোগাযোগ করা হয়নি, টাকা খরচ হয়নি; queue-তে sourcing done, নতুন pending: finance landed-cost worksheet
+- পরের ধাপ: Brand — PawNest / SB Paw trademark search checklist
+- সৌরভের কাছে লাগবে: এখন নতুন কিছু না; আগের blocked দুটোই আছে — seller account খোলা (নিজে submit), sample-এর টাকা/অনুমতি
+
 ## 2026-12-31 (Asia/Dhaka)
 - Task: Images — product ছবির plan (queue-র প্রথম pending)
 - হলো: team/06-images.md-তে পূর্ণ plan — Amazon নিয়ম sourceসহ (main image pure white RGB 255,255,255, 85% frame, 1,000px+ zoom; target 2,000×2,000 JPEG), litter mat-এর ৭টা slot (main/infographic/lifestyle/size/detail/পরিষ্কার 3 ধাপ/what's in box) + video ধারণা, infographic লেখার খসড়া (শতাংশ দাবি ছাড়া), AI সীমা (AI product main image নয়, AI মানুষ থাকলে contains-synthetic-performer tag — আমাদের plan-এ মানুষ নেই), sample এলে ফোনে zero-budget shooting plan ও checklist; queue-তে images done, নতুন pending: brand trademark search checklist
