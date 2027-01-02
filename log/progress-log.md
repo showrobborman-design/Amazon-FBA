@@ -9,6 +9,12 @@ Format (প্রতিটা run-এ উপরে নতুন entry):
 - সৌরভের কাছে লাগবে: <কিছু থাকলে, না থাকলে "কিছু না">
 ```
 
+## 2027-01-02 (Asia/Dhaka)
+- Task: Brand — PawNest / SB Paw trademark search checklist (queue-র প্রথম pending)
+- হলো: team/04-brand.md-তে পূর্ণ checklist — খরচ ছাড়া যাচাইয়ের ধাপ (USPTO Trademark Search field-tag উদাহরণসহ, WIPO Global Brand Database, EUIPO eSearch plus/TMview, Amazon ও web common-law খোঁজা), খুঁজতে হবে এমন class (litter mat-এর জন্য 21 ও 27, সাথে 18/20/28/31), সব বানান-ভিন্নতা, সবুজ/হলুদ/লাল সিদ্ধান্তের নিয়ম, ফলাফল লেখার টেবিল; প্রাথমিক web যাচাইয়ে সতর্ক সংকেত: PawNest নামে EU trademark application 018884489 (pet পণ্য, Class 18/28), Amazon-এ PawsNest, LLC-র cat scratcher (ASIN B0CXMQTLJK) — PawNest এগিয়ে নেওয়া ঝুঁকিপূর্ণ (অনুমান); SB Paw-তে শুধু SB Paw Spa grooming ব্যবসা পাওয়া গেছে, register যাচাই বাকি; Brand Registry-তে pending/registered trademark লাগে, foreign-domiciled বলে USPTO filing-এ US attorney লাগবে — এখন কোনো খরচ/application/domain কেনা হয়নি; queue-তে brand done, নতুন pending: backup brand name shortlist
+- পরের ধাপ: Finance — landed cost হিসাবের খালি worksheet
+- সৌরভের কাছে লাগবে: এখনই টাকা নয়; সিদ্ধান্ত লাগবে পরে — PawNest বাদ দিয়ে backup নাম, নাকি SB Paw এগিয়ে নেওয়া (packaging ছাপার আগে); আগের blocked দুটোই আছে — seller account খোলা (নিজে submit), sample-এর টাকা/অনুমতি
+
 ## 2027-01-01 (Asia/Dhaka)
 - Task: Sourcing — litter mat supplier খোঁজার checklist (queue-র প্রথম pending)
 - হলো: team/03-sourcing.md-তে পূর্ণ checklist — যোগাযোগের আগের spec sheet (EVA/honeycomb/waterproof, প্রচলিত মাপ উদাহরণসহ source), supplier filter (Verified badge মানেই মানের গ্যারান্টি নয়, Trade Assurance, factory বনাম trading), সবার জন্য একই RFQ প্রশ্ন (MOQ, 100/300/500 ধাপে দাম, sample খরচ/দিন, lead time, unit ওজন/carton, certificate, payment terms), FBA poly bag নিয়ম (1.5 mil, 5 inch মুখে suffocation warning, barcode scan — sourceসহ), sample যাচাই, red flag, খালি তুলনার টেবিল, আর না-পাঠানো যোগাযোগের খসড়া বার্তা; কোনো supplier-কে যোগাযোগ করা হয়নি, টাকা খরচ হয়নি; queue-তে sourcing done, নতুন pending: finance landed-cost worksheet
